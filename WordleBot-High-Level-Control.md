@@ -59,9 +59,9 @@
 ### Hardware Setup
 
 1. Mount the UR3e arm at the origin of the gameboard coordinate frame. The robot base should be aligned so that the end-effector reaches the full 0.9 × 0.45 m gameboard surface.
-2. Attach the OnRobot parallel jaw gripper. Ensure finger spacing is calibrated to grip 50 mm letter cubes reliably.
+2. Attach the OnRobot parallel jaw gripper. 
 3. Position the gameboard flat in front of the robot. The Wordle zone (five destination slots) should sit at Y ≈ 0.225 m from the robot base, centred on X = 0.
-4. Place letter tile cubes in the staging area (outer grid cells, away from the Wordle zone). Tile heights should be consistent so that Z ≈ 0.025 m above the board surface.
+4. Place letter tile cubes in the staging area. Tile heights should be consistent so that Z ≈ 0.025 m above the board surface.
 
 ### Software Installation
 
