@@ -198,6 +198,17 @@ Expected outcome:
 - The planning scene contains a floor collision object.
 - A `sensor_guard` collision cylinder is attached to `tool0`.
 - RViz shows the UR3e, RG2 gripper, planning scene, and MTC visualisation markers.
+- run(): mission interface active — waiting for goals.
+
+bash```
+[wordlebot_control_node-1] [INFO] [1778657103.367082429] [WordleBotControlNode]: WordleBotControlNode initialised.
+[wordlebot_control_node-1] [INFO] [1778657103.367116224] [WordleBotControlNode]: Mission thread started.
+[wordlebot_control_node-1] [INFO] [1778657103.368151940] [WordleBotController]: Sensor guard collision cylinder detached from tool0.
+[wordlebot_control_node-1] [INFO] [1778657103.368258716] [WordleBotController]: Collision scene cleared.
+[wordlebot_control_node-1] [INFO] [1778657103.869160968] [WordleBotController]: Sensor guard attached to tool0
+[wordlebot_control_node-1] [INFO] [1778657103.869218167] [WordleBotController]: Collision scene set up: floor added, sensor guard attached.
+[wordlebot_control_node-1] [INFO] [1778657103.869227486] [WordleBotControlNode]: run(): mission interface active — waiting for goals.
+```
 
 Add expected screenshots here:
 
@@ -560,7 +571,6 @@ For custom collision objects, republish the same object ID with `operation: 2`.
 ## Known Limitations
 
 - Resume and abort topics are declared but not implemented.
-- Hardware BOM, workstation specs, and final physical workspace documentation still need project-specific values.
 - Scan-sweep poses in `config/scan_sweep_poses.yaml` are marked as placeholders and should be validated on the physical robot.
 - Letter collision geometry is fixed to a `0.05 m` cube.
 - The pick-and-place pipeline assumes perception publishes poses in or transformable to the `world` frame.
