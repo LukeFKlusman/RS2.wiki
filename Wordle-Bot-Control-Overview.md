@@ -88,3 +88,66 @@ Use this page as the integration overview. Refer to the detailed package documen
 ```bash
 colcon build --packages-select wordlebot_control hl_control
 ```
+
+### Terminal 2: Start the UR + OnRobot Driver
+
+Simulation / fake hardware:
+
+```bash
+ros2 launch ur_onrobot_control start_robot.launch.py \
+  ur_type:=ur3e \
+  onrobot_type:=rg2 \
+  use_fake_hardware:=true \
+  launch_rviz:=false
+```
+
+Real robot:
+
+```bash
+ros2 launch ur_onrobot_control start_robot.launch.py \
+  ur_type:=ur3e \
+  onrobot_type:=rg2 \
+  robot_ip:=192.168.0.191 \
+  launch_rviz:=false
+```
+
+### Terminal 3: Start MoveIt
+
+Simulation / fake hardware:
+
+```bash
+ros2 launch ur_onrobot_moveit_config ur_onrobot_moveit.launch.py \
+  ur_type:=ur3e \
+  onrobot_type:=rg2 \
+  launch_rviz:=false
+```
+
+Real robot:
+
+```bash
+ros2 launch ur_onrobot_moveit_config ur_onrobot_moveit.launch.py \
+  ur_type:=ur3e \
+  onrobot_type:=rg2 \
+  robot_ip:=192.168.0.191 \
+  launch_rviz:=false
+```
+
+### Terminal 4: Start RViz
+
+Recommended WordleBot RViz configuration:
+
+```bash
+ros2 launch wordlebot_control wordlebot_rviz.launch.py
+```
+
+Alternative UR OnRobot tutorial RViz:
+
+```bash
+ros2 launch ur_onrobot_hello_moveit tutorials_rviz.launch.py
+```
+
+### Terminal 5: Start the WordleBot Control Node
+
+```bash
+ros2 launch wordlebot_control wordle_bot_mtc.launch.py
+```
