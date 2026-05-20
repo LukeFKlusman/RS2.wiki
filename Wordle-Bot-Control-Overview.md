@@ -82,3 +82,9 @@ Use this page as the integration overview. Refer to the detailed package documen
 
 - `hl_control` technical documentation
 - `wordlebot_control` technical documentation
+
+
+
+```bash
+colcon build --packages-select wordlebot_control hl_control
+```
