@@ -151,3 +151,9 @@ ros2 launch ur_onrobot_hello_moveit tutorials_rviz.launch.py
 ```bash
 ros2 launch wordlebot_control wordle_bot_mtc.launch.py
 ```
+
+**Terminal 6: Launch hl_control**
+
+```bash
+ros2 launch hl_control hl_control.launch.py
+```
