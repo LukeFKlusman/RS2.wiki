@@ -87,6 +87,7 @@ Use this page as the integration overview. Refer to the detailed package documen
 
 ```bash
 colcon build --packages-select wordlebot_control hl_control
+source install/setup.bash
 ```
 
 ### Terminal 2: Start the UR + OnRobot Driver
