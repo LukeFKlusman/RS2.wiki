@@ -509,6 +509,9 @@ python3 -m pytest src/wordlebot_control/test/tc1_key_control_concepts.py -k tc1_
 python3 -m pytest src/wordlebot_control/test/tc1_key_control_concepts.py -k tc1_2 -s -v
 python3 -m pytest src/wordlebot_control/test/tc1_key_control_concepts.py -k tc1_5 -s -v
 python3 -m pytest src/wordlebot_control/test/tc1_key_control_concepts.py -k tc1_6 -s -v
+
+python3 -m pytest src/wordlebot_control/test/tc2_advanced_motion_control.py -k tc2_4 -s -v
+
 ```
 
 ## Troubleshooting and FAQs
