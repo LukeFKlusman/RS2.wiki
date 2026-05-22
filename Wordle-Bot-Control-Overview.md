@@ -164,7 +164,7 @@ ros2 topic pub --once /perception/gameboard_state hl_control/msg/GameboardState 
   "{letters: [
     {letter: 'C', object_id: 'C_object_1',
      pose: {header: {frame_id: 'world'},
-            pose: {position: {x: -0.30, y: 0.075, z: 0.025},
+            pose: {position: {x: -0.30, y: 0.15, z: 0.025},
                    orientation: {w: 1.0}}}},
     {letter: 'R', object_id: 'R_object_1',
      pose: {header: {frame_id: 'world'},
